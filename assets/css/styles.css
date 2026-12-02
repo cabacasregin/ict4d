@@ -520,3 +520,5 @@ dialog::backdrop { background: rgba(8, 14, 28, .72); backdrop-filter: blur(4px);
 @media (max-width: 860px) { .seals img { width: 32px; height: 32px; } .seals { padding-right: 10px; gap: 4px; } .brand-wrap { gap: 10px; } }
 @media (max-width: 440px) { .brand-text { display: none; } }
 :root[data-theme="dark"] .brand-mark { background: #fff; border-radius: 12px; padding: 3px 5px; }
+.person span { display: block; line-height: 1.4; margin-top: 3px; }
+.team { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
