@@ -522,3 +522,22 @@ dialog::backdrop { background: rgba(8, 14, 28, .72); backdrop-filter: blur(4px);
 :root[data-theme="dark"] .brand-mark { background: #fff; border-radius: 12px; padding: 3px 5px; }
 .person span { display: block; line-height: 1.4; margin-top: 3px; }
 .team { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+
+/* ---- SDG tiles ---- */
+.sdg { --c: #666; display: inline-flex; flex-direction: column; justify-content: space-between; width: 92px; height: 92px; padding: 8px 9px; border-radius: 6px; background: var(--c); color: #fff; flex: none; line-height: 1.1; }
+.sdg b { font: 800 1.9rem/1 var(--font-display); }
+.sdg i { font: 700 .62rem/1.15 var(--font-display); font-style: normal; text-transform: uppercase; letter-spacing: .02em; }
+.sdg.dark { color: #1a1a1a; }
+.sdg.mini { width: 30px; height: 30px; padding: 0; align-items: center; justify-content: center; border-radius: 5px; }
+.sdg.mini b { font-size: .95rem; }
+.sdg-row { display: flex; gap: 6px; margin: 0 0 12px; }
+.sdg-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.sdg-list li { display: flex; gap: 16px; align-items: flex-start; }
+.sdg-list p { margin: 2px 0 0; color: var(--ink-soft); font-size: .94rem; }
+.sdg-summary { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+.sdg-card { display: flex; gap: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+.sdg-card h3 { font-size: 1.05rem; margin-bottom: .15em; }
+.sdg-card .count { font: 700 .74rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--accent-text); margin-bottom: .5em; }
+.sdg-card ul { margin: 0; padding-left: 1.1em; color: var(--ink-soft); font-size: .86rem; }
+@media (max-width: 720px) { .sdg-summary { grid-template-columns: 1fr; } .sdg-card .sdg { width: 72px; height: 72px; } }
+@media (max-height: 700px) and (min-width: 721px) { .sdg-row { margin-bottom: 8px; } }

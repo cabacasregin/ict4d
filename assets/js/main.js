@@ -92,6 +92,14 @@
   }
   function year(e) { return e.date ? e.date.slice(0, 4) : "Undated"; }
 
+  var SDG = {1:["No Poverty","#E5243B"],2:["Zero Hunger","#DDA63A",1],3:["Good Health and Well-being","#4C9F38"],4:["Quality Education","#C5192D"],5:["Gender Equality","#FF3A21"],6:["Clean Water and Sanitation","#26BDE2",1],7:["Affordable and Clean Energy","#FCC30B",1],8:["Decent Work and Economic Growth","#A21942"],9:["Industry, Innovation and Infrastructure","#FD6925"],10:["Reduced Inequalities","#DD1367"],11:["Sustainable Cities and Communities","#FD9D24",1],12:["Responsible Consumption and Production","#BF8B2E",1],13:["Climate Action","#3F7E44"],14:["Life Below Water","#0A97D9"],15:["Life on Land","#56C02B",1],16:["Peace, Justice and Strong Institutions","#00689D"],17:["Partnerships for the Goals","#19486A"]};
+  var SDG_SHORT = {1:"No Poverty",2:"Zero Hunger",3:"Good Health",4:"Quality Education",5:"Gender Equality",6:"Clean Water",7:"Clean Energy",8:"Decent Work",9:"Industry, Innovation",10:"Reduced Inequalities",11:"Sustainable Cities",12:"Responsible Consumption",13:"Climate Action",14:"Life Below Water",15:"Life on Land",16:"Peace and Justice",17:"Partnerships"};
+  // Tile in the official SDG colour (not the UN pictogram): number + short name
+  function sdgTile(n, mini) {
+    var d = SDG[n];
+    return '<span class="sdg' + (mini ? " mini" : "") + (d[2] ? " dark" : "") + '" style="--c:' + d[1] + '" title="SDG ' + n + ": " + esc(d[0]) + '" role="img" aria-label="SDG ' + n + ": " + esc(d[0]) + '"><b>' + n + "</b>" + (mini ? "" : "<i>" + esc(SDG_SHORT[n]) + "</i>") + "</span>";
+  }
+
   /* ---------- lightbox ---------- */
   var lb, lbItems = [], lbI = 0;
   function openLightbox(items, i) {
@@ -132,6 +140,9 @@
     var body = "";
     if (entry.date_note) body += '<p class="note">' + esc(entry.date_note) + "</p>";
     body += '<h4>Highlights</h4><ul class="hl-list">' + entry.highlights.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>";
+    if (entry.sdgs && entry.sdgs.length) {
+      body += "<h4>Sustainable Development Goals</h4><ul class=\"sdg-list\">" + entry.sdgs.map(function (g) { return "<li>" + sdgTile(g.n) + "<div><b>SDG " + g.n + ": " + esc(SDG[g.n][0]) + "</b><p>" + esc(g.why) + "</p></div></li>"; }).join("") + "</ul>";
+    }
     body += '<h4>Photos</h4>';
     if (entry.images.length) {
       body += '<div class="photo-grid">' + entry.images.map(function (s, k) { return '<button class="media" data-lb="' + k + '" aria-label="Open photo ' + (k + 1) + '">' + img(s, entry.title + " photo " + (k + 1)) + "</button>"; }).join("") + "</div>";
@@ -170,5 +181,5 @@
     reveal();
   });
 
-  window.ICT = { D: D, $: $, $$: $$, esc: esc, ICON: ICON, placeholder: placeholder, img: img, cover: cover, idxOf: idxOf, byId: byId, ordered: ordered, year: year, openEntry: openEntry, openLightbox: openLightbox, reveal: reveal };
+  window.ICT = { SDG: SDG, sdgTile: sdgTile, D: D, $: $, $$: $$, esc: esc, ICON: ICON, placeholder: placeholder, img: img, cover: cover, idxOf: idxOf, byId: byId, ordered: ordered, year: year, openEntry: openEntry, openLightbox: openLightbox, reveal: reveal };
 })();

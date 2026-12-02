@@ -25,6 +25,20 @@ window.ICT4D = {
     "Webinar: ICT for Disaster Risk Management and Cross-Sector Collaboration for DRM",
     "Key LGU focal persons: Arch. Alberto Gimay (MDRRMO) and Ma'am Jeannie Concepcion (MDPC)"
    ],
+   "sdgs": [
+    {
+     "n": 17,
+     "why": "A MOA with the Local Government of Zarraga and a cross-sector collaboration webinar bring academe, LGU, business and civil society together (partnerships for the goals)."
+    },
+    {
+     "n": 11,
+     "why": "Builds capacity for disaster risk management in communities, aligned with the NDRRM Plan and the Local Action Plan on hazards, vulnerabilities and capacities."
+    },
+    {
+     "n": 13,
+     "why": "Disaster risk assessment and ICT applications for DRM strengthen resilience and adaptive capacity to climate-related hazards such as flooding."
+    }
+   ],
    "sources": [
     {
      "page": "WVSU – College of ICT",
@@ -88,6 +102,16 @@ window.ICT4D = {
     "Balud I, Balud II, Balud Lilo-an, Jalaud Norte, Jalaud Sur and Sigangao took part",
     "Identified current state, gaps and the desired future condition of the communities",
     "Participants committed to the next activity on web and social media presence"
+   ],
+   "sdgs": [
+    {
+     "n": 11,
+     "why": "Inspects flood-prone Brgy. Balud Lilo-an beside the Jalaur River and identifies where households are most at risk."
+    },
+    {
+     "n": 13,
+     "why": "Gap analysis of the skills needed to collect, report and analyse disaster data, and the desired future condition of the communities."
+    }
    ],
    "sources": [
     {
@@ -169,6 +193,20 @@ window.ICT4D = {
     "Leveraging ICT Tools for Web and Social Media Presence of Community-based DRR",
     "Goal: a Google Site and a Facebook Page for each barangay",
     "Facilitated by Shem Durst Elijah B. Sandig with CICT faculty"
+   ],
+   "sdgs": [
+    {
+     "n": 4,
+     "why": "Hands-on training for 41 barangay officials and volunteers in building websites and managing social media pages."
+    },
+    {
+     "n": 9,
+     "why": "Extends ICT access and tools (Google Sites, Facebook Pages) to barangay level for disaster and emergency communications."
+    },
+    {
+     "n": 11,
+     "why": "Strengthens community-level disaster and emergency communication and the integration of technology in Local Action Plans."
+    }
    ],
    "sources": [
     {
@@ -285,6 +323,20 @@ window.ICT4D = {
     "Tablets earmarked for Household Baseline Data and vulnerable-population identification",
     "Hands-on: Android setup, Gmail accounts, Facebook"
    ],
+   "sdgs": [
+    {
+     "n": 4,
+     "why": "50 participants from 24 barangays gain ICT skills: Android setup, Gmail accounts and Facebook."
+    },
+    {
+     "n": 9,
+     "why": "Tablets donated by the College of ICT widen access to devices and ICT at the grassroots."
+    },
+    {
+     "n": 10,
+     "why": "Bridges digital skills gaps for community members and prepares identification of the most vulnerable households."
+    }
+   ],
    "sources": [
     {
      "page": "WVSU – College of ICT",
@@ -334,6 +386,16 @@ window.ICT4D = {
     "Target participants, venue and logistics finalized",
     "Tour of the new MDRRM Office and Evacuation Center",
     "CICT research outputs proposed for piloting in Zarraga"
+   ],
+   "sdgs": [
+    {
+     "n": 17,
+     "why": "College, MDRRMO and municipal planning office jointly plan participants, venue and logistics, and agree to pilot CICT research outputs in Zarraga."
+    },
+    {
+     "n": 11,
+     "why": "Visit to the new MDRRM Office and Evacuation Center informs preparedness planning for the municipality."
+    }
    ],
    "sources": [
     {
@@ -396,6 +458,20 @@ window.ICT4D = {
     "ICT4D Data Management Framework introduced by Dr. Concepcion",
     "Master list of households digitized through a mobile data collection form",
     "Mobile devices handed to each of the 24 barangays"
+   ],
+   "sdgs": [
+    {
+     "n": 9,
+     "why": "Mobile devices distributed to all 24 barangays and a mobile data collection form for the household master list."
+    },
+    {
+     "n": 11,
+     "why": "Introduces the Data Management Framework so communities can support disaster preparedness and response with data."
+    },
+    {
+     "n": 17,
+     "why": "Builds a shared data ecosystem across barangays and the LGU, improving the availability of timely, reliable data."
+    }
    ],
    "sources": [
     {
@@ -462,6 +538,16 @@ window.ICT4D = {
     "Lo-Fi mapping of community assets, then digitized with mapping tools",
     "Field observations validated the incident-reporting form (RDANA)",
     "Supported by BSIS 4th Year students and the AxIS Organization"
+   ],
+   "sdgs": [
+    {
+     "n": 11,
+     "why": "Lo-Fi community mapping of assets and a damage assessment form field-tested during Typhoon Kristine support rapid needs analysis."
+    },
+    {
+     "n": 13,
+     "why": "Real-time data collection during an actual weather event strengthens preparedness and response to climate-related hazards."
+    }
    ],
    "sources": [
     {
@@ -539,6 +625,20 @@ window.ICT4D = {
     "Flood Susceptibility Map overlaid with barangay boundaries",
     "Flood Preparedness IEC reviewed for its Hiligaynon translation",
     "Digital Map of Evacuation Sites from the community mapping"
+   ],
+   "sdgs": [
+    {
+     "n": 13,
+     "why": "Flood susceptibility maps and scenario planning translate hazard data into response strategies."
+    },
+    {
+     "n": 11,
+     "why": "Evacuation-site map, Hiligaynon flood-preparedness IEC and dashboard support safer, better prepared communities."
+    },
+    {
+     "n": 17,
+     "why": "Stakeholders across municipal offices sign a pledge of commitment to use the project's data and tools."
+    }
    ],
    "sources": [
     {
@@ -630,6 +730,20 @@ window.ICT4D = {
     "Mobile data collection with Barangay Service Point Officers",
     "Student research: SOS communication, digital flood simulation, hazard + population web system",
     "Barangays presented draft Local Emergency Response Plans"
+   ],
+   "sdgs": [
+    {
+     "n": 13,
+     "why": "Barangays analyse vulnerability and population-at-risk data and draft Local Emergency Response Plans."
+    },
+    {
+     "n": 11,
+     "why": "Consolidated data boards and dashboards help local governments plan for exposed populations."
+    },
+    {
+     "n": 9,
+     "why": "Student research on SOS communication, digital flood simulation and a hazard-and-population web system shows innovation in service of communities."
+    }
    ],
    "sources": [
     {
@@ -729,6 +843,20 @@ window.ICT4D = {
     "Solutions designed around actual local workflows",
     "Site assessment for digital tools, automated reporting and visualization"
    ],
+   "sdgs": [
+    {
+     "n": 17,
+     "why": "Mayor, MDRRMO and the college align the project's technical direction with Zarraga's disaster management priorities."
+    },
+    {
+     "n": 9,
+     "why": "Site assessment for deploying digital data collection, automated reporting and visualization tools."
+    },
+    {
+     "n": 11,
+     "why": "Focus on improving information flow between barangay responders and the MDRRMO."
+    }
+   ],
    "sources": [
     {
      "page": "WVSU – College of ICT",
@@ -786,6 +914,20 @@ window.ICT4D = {
     "Disaster-related data collection workflow",
     "Messenger → Google Sheets consolidation and dashboarding",
     "ICT-based disaster technology being prepared for deployment in Zarraga"
+   ],
+   "sdgs": [
+    {
+     "n": 4,
+     "why": "Training for MDRRMO and barangay personnel on data workflows, Messenger reporting, chatbots and Google Sheets dashboards."
+    },
+    {
+     "n": 9,
+     "why": "Chatbot automation and Messenger-to-Sheets integration bring accessible ICT into reporting, and a CICT-developed technology is readied for deployment."
+    },
+    {
+     "n": 11,
+     "why": "Connects data collection, reporting, consolidation and visualization to support timely disaster response."
+    }
    ],
    "sources": [
     {
@@ -859,6 +1001,16 @@ window.ICT4D = {
     "Led by Dean Concepcion with Dr. Cabacas and Mr. Sandig",
     "Project plans and activities presented",
     "College and LGU reaffirmed continued collaboration"
+   ],
+   "sdgs": [
+    {
+     "n": 17,
+     "why": "The college briefs the incoming mayor and aligns project objectives with the MDRRMO, sustaining the partnership across administrations."
+    },
+    {
+     "n": 16,
+     "why": "Supports effective local institutions by aligning the project with the LGU's disaster risk reduction directives."
+    }
    ],
    "sources": [
     {

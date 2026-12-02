@@ -62,3 +62,9 @@ Edit either, re-run the script, and the site updates. `assets/js/data.js` is gen
 - The Mayor-Elect courtesy visit stays undated and sits in an "Undated" group at the end.
 
 Each merge is noted in the entry dialog, and the original post links are kept.
+
+## SDG mapping
+
+Each activity's Sustainable Development Goals and the reasoning are in the `SDGS` table in `tools/build_data.py`.
+Goals appear as coloured number tiles on timeline cards, with the reasoning in each activity's dialog and a summary on the About page.
+The tiles use the official SDG colours but not the UN pictograms. To use the official icons, download them from the UN SDG site and swap them in `sdgTile()` in `assets/js/main.js`.

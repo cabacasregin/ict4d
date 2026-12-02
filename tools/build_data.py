@@ -162,6 +162,56 @@ ENTRIES = [
                      "College and LGU reaffirmed continued collaboration"]),
 ]
 
+
+# ---------------------------------------------------------------- SDG analysis
+# Goals each activity contributes to, with the reasoning drawn from the post content.
+SDGS = {
+ "project-launch": [
+  (17, "A MOA with the Local Government of Zarraga and a cross-sector collaboration webinar bring academe, LGU, business and civil society together (partnerships for the goals)."),
+  (11, "Builds capacity for disaster risk management in communities, aligned with the NDRRM Plan and the Local Action Plan on hazards, vulnerabilities and capacities."),
+  (13, "Disaster risk assessment and ICT applications for DRM strengthen resilience and adaptive capacity to climate-related hazards such as flooding.")],
+ "ocular-inspection-gap-analysis": [
+  (11, "Inspects flood-prone Brgy. Balud Lilo-an beside the Jalaur River and identifies where households are most at risk."),
+  (13, "Gap analysis of the skills needed to collect, report and analyse disaster data, and the desired future condition of the communities.")],
+ "mainstreaming-online-drr": [
+  (4, "Hands-on training for 41 barangay officials and volunteers in building websites and managing social media pages."),
+  (9, "Extends ICT access and tools (Google Sites, Facebook Pages) to barangay level for disaster and emergency communications."),
+  (11, "Strengthens community-level disaster and emergency communication and the integration of technology in Local Action Plans.")],
+ "mobile-digital-literacy": [
+  (4, "50 participants from 24 barangays gain ICT skills: Android setup, Gmail accounts and Facebook."),
+  (9, "Tablets donated by the College of ICT widen access to devices and ICT at the grassroots."),
+  (10, "Bridges digital skills gaps for community members and prepares identification of the most vulnerable households.")],
+ "preparation-meeting": [
+  (17, "College, MDRRMO and municipal planning office jointly plan participants, venue and logistics, and agree to pilot CICT research outputs in Zarraga."),
+  (11, "Visit to the new MDRRM Office and Evacuation Center informs preparedness planning for the municipality.")],
+ "three-day-extension-launch": [
+  (9, "Mobile devices distributed to all 24 barangays and a mobile data collection form for the household master list."),
+  (11, "Introduces the Data Management Framework so communities can support disaster preparedness and response with data."),
+  (17, "Builds a shared data ecosystem across barangays and the LGU, improving the availability of timely, reliable data.")],
+ "day-two-extension-activity": [
+  (11, "Lo-Fi community mapping of assets and a damage assessment form field-tested during Typhoon Kristine support rapid needs analysis."),
+  (13, "Real-time data collection during an actual weather event strengthens preparedness and response to climate-related hazards.")],
+ "scenario-planning-pledge": [
+  (13, "Flood susceptibility maps and scenario planning translate hazard data into response strategies."),
+  (11, "Evacuation-site map, Hiligaynon flood-preparedness IEC and dashboard support safer, better prepared communities."),
+  (17, "Stakeholders across municipal offices sign a pledge of commitment to use the project's data and tools.")],
+ "data-informed-drr-workshop": [
+  (13, "Barangays analyse vulnerability and population-at-risk data and draft Local Emergency Response Plans."),
+  (11, "Consolidated data boards and dashboards help local governments plan for exposed populations."),
+  (9, "Student research on SOS communication, digital flood simulation and a hazard-and-population web system shows innovation in service of communities.")],
+ "preparatory-meeting-ocular-2026": [
+  (17, "Mayor, MDRRMO and the college align the project's technical direction with Zarraga's disaster management priorities."),
+  (9, "Site assessment for deploying digital data collection, automated reporting and visualization tools."),
+  (11, "Focus on improving information flow between barangay responders and the MDRRMO.")],
+ "data-driven-training-2026": [
+  (4, "Training for MDRRMO and barangay personnel on data workflows, Messenger reporting, chatbots and Google Sheets dashboards."),
+  (9, "Chatbot automation and Messenger-to-Sheets integration bring accessible ICT into reporting, and a CICT-developed technology is readied for deployment."),
+  (11, "Connects data collection, reporting, consolidation and visualization to support timely disaster response.")],
+ "courtesy-visit-mayor-elect": [
+  (17, "The college briefs the incoming mayor and aligns project objectives with the MDRRMO, sustaining the partnership across administrations."),
+  (16, "Supports effective local institutions by aligning the project with the LGU's disaster risk reduction directives.")],
+}
+
 def list_files(d, exts):
     if not os.path.isdir(d):
         return []
@@ -181,7 +231,7 @@ for e in ENTRIES:
     flat = lambda sec: " ".join(sec["paragraphs"])
     sections = [a for a in sections if not any(a is not b and flat(a) in flat(b) for b in sections)]
     out = {k: v for k, v in e.items() if k != "posts"}
-    out.update(sources=sources, sections=sections, facebook_photo_count=len(photos),
+    out.update(sdgs=[dict(n=n, why=w) for n, w in SDGS[e["id"]]], sources=sources, sections=sections, facebook_photo_count=len(photos),
                facebook_photos=photos, images=imgs, post_url=srcs[0]["post_url"])
     entries.append(out)
 

@@ -25,6 +25,7 @@
       '<div class="place">' + ICON.pin + "<span>" + esc(e.place) + "</span></div>" +
       '<p class="sum">' + esc(e.summary) + "</p>" +
       '<ul class="hl">' + e.highlights.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" +
+      '<div class="sdg-row" aria-label="Sustainable Development Goals">' + (e.sdgs || []).map(function (g) { return I.sdgTile(g.n, true); }).join("") + "</div>" +
       '<ul class="chips">' + e.chips.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" +
       '<button type="button" class="btn small" data-open>Read the full report ' + ICON.arrow + "</button></div></div></article>";
   }
