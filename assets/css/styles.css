@@ -509,3 +509,6 @@ dialog::backdrop { background: rgba(8, 14, 28, .72); backdrop-filter: blur(4px);
 
 .brand-mark { height: 48px; width: auto; }
 @media (max-width: 860px) { .brand-mark { height: 42px; } }
+
+.brand-mark { height: 46px; width: auto; }
+@media (max-width: 860px) { .brand-mark { height: 40px; } }
