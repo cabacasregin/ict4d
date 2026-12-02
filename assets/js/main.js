@@ -45,7 +45,7 @@
     if (h) {
       h.className = "site-header";
       h.innerHTML = '<div class="wrap">' +
-        '<a class="brand" href="index.html" aria-label="ICT4D home"><img class="brand-mark" src="assets/logos/ict4d-mark.webp" alt="" width="46" height="39">' +
+        '<a class="brand" href="index.html" aria-label="ICT4D home"><img class="brand-mark" src="assets/logos/ict4d-mark.webp" alt="" width="32" height="38">' +
         '<span class="brand-text">ICT4D<small>WVSU · College of ICT</small></span></a>' +
         '<nav class="nav" id="nav" aria-label="Main">' + PAGES.map(function (p) { return '<a href="' + p[1] + '"' + (p[0] === page ? ' aria-current="page"' : "") + ">" + p[2] + "</a>"; }).join("") + "</nav>" +
         '<div class="header-actions"><button class="icon-btn theme-toggle" type="button" aria-pressed="false">' + ICON.sun + ICON.moon + "</button>" +
