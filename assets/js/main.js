@@ -45,8 +45,8 @@
     if (h) {
       h.className = "site-header";
       h.innerHTML = '<div class="wrap">' +
-        '<a class="brand" href="index.html" aria-label="ICT4D home"><img class="brand-mark" src="assets/logos/ict4d-mark.webp" alt="" width="52" height="46">' +
-        '<span class="brand-text">ICT4D<small>WVSU · College of ICT</small></span></a>' +
+        '<div class="brand-wrap"><span class="seals"><img src="assets/logos/cict.webp" alt="WVSU College of Information and Communications Technology seal" width="40" height="40"><img src="assets/logos/wvsu.webp" alt="West Visayas State University seal" width="40" height="40"></span><a class="brand" href="index.html" aria-label="ICT4D home"><img class="brand-mark" src="assets/logos/ict4d-mark.webp" alt="" width="52" height="46">' +
+        '<span class="brand-text">ICT4D<small>WVSU · College of ICT</small></span></a></div>' +
         '<nav class="nav" id="nav" aria-label="Main">' + PAGES.map(function (p) { return '<a href="' + p[1] + '"' + (p[0] === page ? ' aria-current="page"' : "") + ">" + p[2] + "</a>"; }).join("") + "</nav>" +
         '<div class="header-actions"><button class="icon-btn theme-toggle" type="button" aria-pressed="false">' + ICON.sun + ICON.moon + "</button>" +
         '<button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">' + ICON.menu + "</button></div></div>";
