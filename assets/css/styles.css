@@ -541,3 +541,15 @@ dialog::backdrop { background: rgba(8, 14, 28, .72); backdrop-filter: blur(4px);
 .sdg-card ul { margin: 0; padding-left: 1.1em; color: var(--ink-soft); font-size: .86rem; }
 @media (max-width: 720px) { .sdg-summary { grid-template-columns: 1fr; } .sdg-card .sdg { width: 72px; height: 72px; } }
 @media (max-height: 700px) and (min-width: 721px) { .sdg-row { margin-bottom: 8px; } }
+
+.sdg { position: relative; overflow: hidden; }
+.sdg > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.sdg.md { width: 66px; height: 66px; padding: 6px 7px; border-radius: 5px; }
+.sdg.md b { font-size: 1.35rem; }
+.sdg.md i { font-size: .5rem; }
+.sdg-row { gap: 8px; align-items: center; flex-wrap: wrap; }
+.sdg-row::before { content: "SDGs"; font: 700 .68rem var(--font-display); letter-spacing: .12em; color: var(--accent-text); margin-right: 2px; }
+@media (max-width: 720px) { .sdg.md { width: 54px; height: 54px; } .sdg.md i { display: none; } .sdg.md { align-items: center; justify-content: center; } }
+.tl-body > * { flex-shrink: 0; }
+@media (max-height: 960px), (max-width: 720px) { .tl-body .hl { display: none; } }
+@media (max-width: 720px) { .tl-body .chips { display: none; } }
