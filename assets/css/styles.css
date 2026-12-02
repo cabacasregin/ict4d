@@ -470,3 +470,34 @@ dialog::backdrop { background: rgba(8, 14, 28, .72); backdrop-filter: blur(4px);
 .tl-body .hl { margin: 0 0 1em; padding-left: 1.1em; color: var(--ink-soft); font-size: .92rem; }
 .tl-body .hl li { margin-bottom: .3em; }
 @media (max-height: 800px), (max-width: 720px) { .tl-body .hl { display: none; } }
+
+/* ---- ICT4D logo set ---- */
+.logo-dark { display: none; }
+:root[data-theme="dark"] .logo-dark { display: block; }
+:root[data-theme="dark"] .logo-light { display: none; }
+.brand-mark { height: 38px; width: auto; }
+.foot-logo { width: min(320px, 100%); height: auto; }
+.orbit .logo-center { position: absolute; z-index: 2; left: 50%; top: 50%; width: 54%; translate: -50% -50%; height: auto; }
+.orbit .logo-a, .orbit .logo-b { width: 25%; }
+.orbit .logo-a { left: 6%; top: 8%; }
+.orbit .logo-b { right: 4%; bottom: 10%; left: auto; top: auto; }
+.cta-mark { height: 56px; width: auto; margin: 0 auto 18px; }
+.page-mark { height: 50px; width: auto; margin-bottom: 14px; }
+.logo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.logo-tile { margin: 0; }
+.lt { height: 220px; display: grid; place-items: center; border-radius: var(--radius); border: 1px solid var(--line); padding: 20px; }
+.lt img { max-height: 100%; width: auto; max-width: 100%; }
+.lt-light { background: #fff; }
+.lt-dark { background: #0a1426; }
+.logo-tile figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: 8px; display: flex; justify-content: space-between; gap: 8px; }
+.lt { overflow: hidden; }
+.lt img { width: 100%; height: 100%; object-fit: contain; }
+.orbit .logo-center { width: 44%; }
+.orbit .logo-a, .orbit .logo-b { width: 23%; }
+.orbit .logo-a { left: 0; top: 4%; }
+.orbit .logo-b { right: 0; bottom: 6%; }
+.orbit .badge { left: 30%; bottom: -2%; }
+.foot-logo { max-height: 150px; width: auto; }
+.lt img { height: 180px; width: 100%; }
+.orbit .logo-a, .orbit .logo-b { height: auto; aspect-ratio: 1; }
+.partner img, .brand-mark { object-fit: contain; }

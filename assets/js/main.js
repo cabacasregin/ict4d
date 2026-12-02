@@ -36,12 +36,16 @@
   var PAGES = [["home", "index.html", "Home"], ["timeline", "timeline.html", "Timeline"], ["gallery", "gallery.html", "Gallery"], ["about", "about.html", "About"]];
   var page = document.body.getAttribute("data-page");
 
+  // logo pair: full colour on light theme, white monochrome on dark theme
+  function L(name, cls, alt) {
+    return '<img class="logo-light ' + cls + '" src="assets/logos/' + name + '.webp" alt="' + alt + '"><img class="logo-dark ' + cls + '" src="assets/logos/' + name + '-white.webp" alt="" aria-hidden="true">';
+  }
   function buildChrome() {
     var h = $("#site-header");
     if (h) {
       h.className = "site-header";
       h.innerHTML = '<div class="wrap">' +
-        '<a class="brand" href="index.html" aria-label="ICT4D home"><span class="brand-logos"><img src="assets/logos/cict.webp" alt="" width="40" height="40"><img src="assets/logos/wvsu.webp" alt="" width="40" height="40"></span>' +
+        '<a class="brand" href="index.html" aria-label="ICT4D home"><img class="brand-mark" src="assets/logos/ict4d-mark.webp" alt="" width="46" height="39">' +
         '<span class="brand-text">ICT4D<small>WVSU · College of ICT</small></span></a>' +
         '<nav class="nav" id="nav" aria-label="Main">' + PAGES.map(function (p) { return '<a href="' + p[1] + '"' + (p[0] === page ? ' aria-current="page"' : "") + ">" + p[2] + "</a>"; }).join("") + "</nav>" +
         '<div class="header-actions"><button class="icon-btn theme-toggle" type="button" aria-pressed="false">' + ICON.sun + ICON.moon + "</button>" +
@@ -55,7 +59,7 @@
     if (f) {
       f.className = "site-footer";
       f.innerHTML = '<div class="wrap"><div class="foot">' +
-        '<div><a class="brand" href="index.html"><span class="brand-logos"><img src="assets/logos/cict.webp" alt="" width="40" height="40"><img src="assets/logos/wvsu.webp" alt="" width="40" height="40"></span><span class="brand-text">ICT4D<small>ICT for Data-Driven Decisions on Disasters</small></span></a>' +
+        '<div><a href="index.html" aria-label="ICT4D home">' + L("ict4d-horizontal-tagline", "foot-logo", 'ICT4D: ICT for Data-Driven Decisions on Disasters') + '</a>' +
         '<p style="margin-top:14px">An extension project of the Information Systems Department, WVSU College of Information and Communications Technology, in partnership with the Local Government of Zarraga, Iloilo.</p></div>' +
         "<div><h4>Explore</h4><ul>" + PAGES.map(function (p) { return '<li><a href="' + p[1] + '">' + p[2] + "</a></li>"; }).join("") + "</ul></div>" +
         '<div><h4>Sources</h4><ul><li><a href="https://www.facebook.com/cictwvsu" target="_blank" rel="noopener">WVSU – College of ICT on Facebook</a></li><li><a href="https://www.facebook.com/weareicon.wvsu" target="_blank" rel="noopener">ICON Publication on Facebook</a></li></ul></div></div>' +
