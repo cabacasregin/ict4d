@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline · ICT4D</title>
+<meta name="description" content="A horizontal scrolling timeline of every ICT4D extension activity with the Local Government of Zarraga, from 2021 to 2026.">
+<meta name="theme-color" content="#fff9f2">
+<link rel="icon" href="assets/logos/cict.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script>
+(function(){var d=document.documentElement;d.classList.remove("no-js");var t=null;try{t=localStorage.getItem("ict4d-theme")}catch(e){}
+if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t)})();
+</script>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="timeline">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Timeline</span>
+    <h1>Every activity, one stop at a time</h1>
+    <p class="lede">Scroll down to travel sideways through the project. Use the switch to read it from past to present or from present to past, and select a stop for the full report.</p>
+  </div>
+</section>
+<section class="tl" id="tl" aria-label="ICT4D activity timeline">
+  <div class="tl-stick">
+    <div class="tl-bar">
+      <div class="tl-now" aria-live="polite"><b id="tl-year">2021</b><span id="tl-count">01 / 12</span></div>
+      <div class="tl-progress" id="tl-progress"><i id="tl-fill"></i></div>
+      <div class="tl-tools">
+        <div class="seg" role="group" aria-label="Timeline order">
+          <button type="button" id="ord-asc" aria-pressed="true"></button>
+          <button type="button" id="ord-desc" aria-pressed="false"></button>
+        </div>
+        <div class="tl-arrows">
+          <button class="icon-btn" id="tl-prev" aria-label="Previous activity"></button>
+          <button class="icon-btn" id="tl-next" aria-label="Next activity"></button>
+        </div>
+      </div>
+    </div>
+    <div class="tl-viewport" id="tl-viewport">
+      <div class="tl-track" id="tl-track"></div>
+    </div>
+  </div>
+</section>
+<noscript><div class="wrap section"><p>This timeline needs JavaScript. Please enable it to view the activities.</p></div></noscript>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/timeline.js"></script>
+</body>
+</html>

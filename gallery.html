@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery · ICT4D</title>
+<meta name="description" content="Photo and video gallery of the ICT4D extension activities of WVSU College of ICT in Zarraga, Iloilo.">
+<meta name="theme-color" content="#fff9f2">
+<link rel="icon" href="assets/logos/cict.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script>
+(function(){var d=document.documentElement;d.classList.remove("no-js");var t=null;try{t=localStorage.getItem("ict4d-theme")}catch(e){}
+if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t)})();
+</script>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="gallery">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Gallery</span>
+    <h1>The project in photos and video</h1>
+    <p class="lede">Albums from every ICT4D activity in Zarraga. Filter by year, and open any photo to view it full-size.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter by year"></div>
+  </div>
+</section>
+<section class="wrap" style="padding-bottom:80px">
+  <div id="videos"></div>
+  <div id="albums"></div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/gallery.js"></script>
+</body>
+</html>
