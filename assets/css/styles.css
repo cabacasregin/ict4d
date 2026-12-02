@@ -553,3 +553,4 @@ dialog::backdrop { background: rgba(8, 14, 28, .72); backdrop-filter: blur(4px);
 .tl-body > * { flex-shrink: 0; }
 @media (max-height: 960px), (max-width: 720px) { .tl-body .hl { display: none; } }
 @media (max-width: 720px) { .tl-body .chips { display: none; } }
+.person > div > b:only-child { font-size: 1.02rem; }
